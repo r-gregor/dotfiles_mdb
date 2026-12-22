@@ -472,6 +472,10 @@ vnoremap <SPACE>4t :s/\(^\s*\)\@<=    /\t/g<CR><BAR>:noh<CR>
 nnoremap <SPACE>2t :%s/\(^\s*\)\@<=  /\t/g<CR><BAR>:noh<CR>
 vnoremap <SPACE>2t :s/\(^\s*\)\@<=  /\t/g<CR><BAR>:noh<CR>
 
+" --- REPLACE LEADING 1 SPACE TO TABS ---
+nnoremap <SPACE>1t :%s/\(^\s*\)\@<= /\t/g<CR><BAR>:noh<CR>
+vnoremap <SPACE>1t :s/\(^\s*\)\@<= /\t/g<CR><BAR>:noh<CR>
+
 " --- REPLACE SINGLE QUOTE INSIDE WORDS WITH APOSTROPHE COMMAND ---
 nnoremap <SPACE>9 :%s/\([[:alpha:]]\)'\([[:alpha:]]\)/\1´\2/g<CR><BAR>:noh<CR>
 
