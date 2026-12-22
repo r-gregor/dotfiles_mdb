@@ -75,6 +75,7 @@ export PG_MJSTF="${HOME}/majstaf"
 export PG_MJBN="${PG_MJSTF}/majbin"
 export PG_GIT="${PG_MJSTF}/${HST}git"
 export FFCMD='/usr/bin/firefox'
+export CMMCMD='/usr/bin/google-chrome-canary'
 export CLPBRDMNGR=/usr/bin/xclip
 
 # === SOURCES ===
